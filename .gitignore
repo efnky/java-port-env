@@ -1,0 +1,6 @@
+target/
+*.class
+.DS_Store
+.idea/
+*.iml
+# NOTE: .env IS committed on purpose (test fixture for port inference)
